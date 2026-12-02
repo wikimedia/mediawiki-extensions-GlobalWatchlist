@@ -6,6 +6,7 @@
 			"Hasley",
 			"Ice bulldog",
 			"Movses",
+			"Piramidion",
 			"Renamerr",
 			"Ата"
 		]
@@ -20,7 +21,7 @@
 	"globalwatchlist-asof": "Станом на $1",
 	"globalwatchlist-changesfeed": "Сайти зі змінами",
 	"globalwatchlist-changetypes": "Тип зміни",
-	"globalwatchlist-editwatchlist": "Редагувати список спостереження",
+	"globalwatchlist-editwatchlist": "Редагувати список",
 	"globalwatchlist-emptyfeed": "Сайти без змін",
 	"globalwatchlist-fetch-site-failure": "Не вдалося отримати зміни",
 	"globalwatchlist-filters": "Фільтри",
