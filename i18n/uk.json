@@ -7,7 +7,8 @@
 			"Ice bulldog",
 			"Renamerr",
 			"Ата",
-			"Movses"
+			"Movses",
+			"Piramidion"
 		]
 	},
 	"globalwatchlist": "Глобальний список спостереження",
@@ -20,7 +21,7 @@
 	"globalwatchlist-asof": "Станом на $1",
 	"globalwatchlist-changesfeed": "Сайти зі змінами",
 	"globalwatchlist-changetypes": "Тип зміни",
-	"globalwatchlist-editwatchlist": "Редагувати список спостереження",
+	"globalwatchlist-editwatchlist": "Редагувати список",
 	"globalwatchlist-emptyfeed": "Сайти без змін",
 	"globalwatchlist-fetch-site-failure": "Не вдалося отримати зміни",
 	"globalwatchlist-filters": "Фільтри",
