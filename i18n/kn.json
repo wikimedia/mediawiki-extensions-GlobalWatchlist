@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"globalwatchlist": "ಜಾಗತಿಕ ವೀಕ್ಷಣಾಪಟ್ಟಿ",
@@ -13,6 +14,7 @@
 	"globalwatchlist-api-error": "\"$1\" ನೊಂದಿಗೆ ಸಂವಹಿಸುವಾಗ ಒಂದು ಎಪಿಐ ದೋಷ ಸಂಭವಿಸಿತು.",
 	"globalwatchlist-changetypes": "ಬದಲಾವಣೆಯ ನಮೂನೆ",
 	"globalwatchlist-editwatchlist": "ವೀಕ್ಷಣಾಪಟ್ಟಿಯನ್ನು ಸಂಪಾದಿಸಿ",
+	"globalwatchlist-filters": "ಶೋಧಕಗಳು",
 	"globalwatchlist-filter-anon": "ಅನಾಮಧೇಯ ಸಂಪಾದನೆಗಳು",
 	"globalwatchlist-filter-bot": "ಬಾಟ್ ಸಂಪಾದನೆಗಳು",
 	"globalwatchlist-filter-minor": "ಚುಟುಕು ಸಂಪಾದನೆಗಳು",
@@ -39,6 +41,7 @@
 	"globalwatchlist-settings-error-anon-bot": "ಅನಾಮಧೇಯ ಬಳಕೆದಾರರು ಬಾಟ್ ಸಂಪಾದನೆಗಳನ್ನು ಮಾಡಲಾರರು",
 	"globalwatchlist-settings-error-anon-minor": "ಅನಾಮಧೇಯ ಬಳಕೆದಾರರು ಚುಟುಕು ಸಂಪಾದನೆಗಳನ್ನು ಮಾಡಲಾರರು",
 	"globalwatchlist-settings-error-bad-sites": "ಅಮಾನ್ಯ ಸೈಟು(ಗಳು): $1",
+	"globalwatchlist-show-newpages": "ಹೊಸ ಪುಟ ರಚನೆಗಳನ್ನು ತೋರಿಸಿ",
 	"globalwatchlist-tour-addsite": "ಒಂದು ಸೈಟನ್ನು ಸೇರಿಸಿ",
 	"globalwatchlist-tour-sitelist": "ಸೈಟುಗಳ ಪಟ್ಟಿ",
 	"prefs-globalwatchlist": "ಜಾಗತಿಕ ವೀಕ್ಷಣಾಪಟ್ಟಿ"
