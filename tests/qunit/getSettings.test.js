@@ -94,7 +94,9 @@
 		);
 	} );
 
-	QUnit.test( 'getSettings.invalidSettings', ( assert ) => {
+	QUnit.test( 'getSettings.invalidSettings', function ( assert ) {
+		// The real module opens a modal alert, which makes the rest of the page inert
+		const loaderLoad = this.sandbox.stub( mw.loader, 'load' );
 		mw.user.options.set( 'global-watchlist-options', 'notValidJson' );
 		const fakeDebugInstance = new FakeDebugger();
 
@@ -105,13 +107,13 @@
 			defaultSettings,
 			'When the user has invalid settings set, the defaults are used'
 		);
-
-		// Technically, the warning is the result of the mw.loader.load call, but
-		// if globalWatchlistDebug.info was called then mw.loader.load should also have
-		// been called
 		assert.strictEqual(
 			fakeDebugInstance.infoCalled,
 			true,
+			'The error is logged'
+		);
+		assert.true(
+			loaderLoad.calledOnceWith( 'ext.globalwatchlist.getsettingserror' ),
 			'User is warned of errors in their settings'
 		);
 	} );
