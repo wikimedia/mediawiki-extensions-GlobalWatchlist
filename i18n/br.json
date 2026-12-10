@@ -76,5 +76,17 @@
 	"globalwatchlist-tour-addsite-description": "Klikit amañ a-us evit ouzhpennañ ur renkad all evit ul lec'hienn",
 	"globalwatchlist-tour-fastmode": "Mod herrek",
 	"globalwatchlist-tour-fastmode-description": "Buanoc'h eo an daskor er mod herrek, hogen gant nebeutoc'h a vunudoù. Ne vez ket enkarget labeloù ar Wikidiaz, hag ur roll eeun pajennoù gant kemmoù a vez diskouezet, hep munudoù a-zivout an aozerien pe ar c'hemmoù end-eeun.",
-	"globalwatchlist-tour-filters": "Dibarzhioù ar silañ"
+	"globalwatchlist-tour-filters": "Dibarzhioù ar silañ",
+	"globalwatchlist-tour-filters-description": "N'emañ ket er roll evezhiañ en holl wikioù an holl zibarzhioù silañ a zo er roll evezhiañ boutin. Ar siloù hegerz eo ar re a bled gant ar c'hemmoù degaset gant implijerien dianav pe gant reoù kevreet, hag ar re a bled gant ar c'hemmoù dister pe ar c'hemmoù a zo bet degaset gant robotoù.",
+	"globalwatchlist-tour-help": "Muioc'h a deuliadurioù",
+	"globalwatchlist-tour-help-description": "Muioc'h a deuliadurioù zo e mediawiki.org",
+	"globalwatchlist-tour-intro": "Arventennoù GlobalWatchlist",
+	"globalwatchlist-tour-intro-description": "An astenn GlobalWatchlist a ouzhpenn ur bajenn dibar, [[Special:GlobalWatchlist]], evit gwelet meur a roll evezhiañ war un dro. Implijet e vez ar bajenn-se evit termeniñ penndibaboù an implijer evit ar roll evezhiañ en holl wikioù.",
+	"globalwatchlist-tour-sitelist": "Roll lec'hiennoù",
+	"globalwatchlist-tour-sitelist-description": "Setu amañ ar roll lec'hiennoù a vo ouzhpennet d'ar roll evezhiañ en holl wikioù. Implijit an URL diazez evit al lec'hienn, da skouer <code>en.wikipedia.org</code>.",
+	"globalwatchlist-tour-types": "Kemmañ an doareoù",
+	"globalwatchlist-tour-types-description": "Gallout a ra an implijerien mestroniañ petore kemmoù a vo lakaet war wel.",
+	"globalwatchlist-unwatch": "paouez da evezhiañ",
+	"globalwatchlist-markpageseen": "merkañ ar bajenn evel lennet",
+	"prefs-globalwatchlist": "Roll evezhiañ en holl wikioù"
 }
